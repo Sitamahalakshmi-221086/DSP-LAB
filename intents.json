@@ -1,0 +1,110 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey"],
+      "responses": [
+        "Hello! 😊",
+        "Hi there!",
+        "Hey! How can I help you?"
+      ]
+    },
+
+    {
+      "tag": "time_greeting_morning",
+      "patterns": ["morning"],
+      "responses": [
+        "Good Morning! ☀️ Have a great day!",
+        "Good Morning! 😊"
+      ]
+    },
+
+    {
+      "tag": "time_greeting_afternoon",
+      "patterns": ["afternoon"],
+      "responses": [
+        "Good Afternoon! 🌤️",
+        "Hope your afternoon is going well!"
+      ]
+    },
+
+    {
+      "tag": "time_greeting_evening",
+      "patterns": ["evening"],
+      "responses": [
+        "Good Evening! 🌆",
+        "Good Evening! How was your day?"
+      ]
+    },
+
+    {
+      "tag": "time_greeting_night",
+      "patterns": ["night"],
+      "responses": [
+        "Good Night! 🌙 Sweet dreams!",
+        "Good Night! Take care 😴"
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": ["thank you", "thanks", "thx"],
+      "responses": [
+        "You're welcome! 😊",
+        "Glad I could help!",
+        "Glad to hear! 👍"
+      ]
+    },
+
+    {
+      "tag": "emoji_happy",
+      "patterns": ["😊", "😄", "😁", "😂", "❤️", "😍"],
+      "responses": [
+        "I see you're happy! 😄",
+        "That smile made my day 😊",
+        "Feeling good, huh? 😍"
+      ]
+    },
+
+    {
+      "tag": "help",
+      "patterns": ["help", "support", "assist"],
+      "responses": [
+        "Sure! Tell me what you need.",
+        "I'm here to help 😊"
+      ]
+    },
+    
+
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "good night"],
+      "responses": [
+        "Bye! 👋",
+        "Take care!",
+        "See you again!"
+      ]
+    },
+    {
+      "tag" : "crack a joke",
+      "patterns" : ["tell me a joke", "make me laugh", "joke"],
+      "responses" : [
+        "Standford university last year ethical hacking topper vi kadha😂",
+        " 17 years ke DRDO scientist!IQ level 226😄"
+      ]
+    },
+    {
+      "tag" : "sad_emojis",
+      "patterns" : ["😔", "😞", "😢", "😭","I am sad","I felt bad"],
+      "responses" :[
+        "I'm here for you! If you need to talk, I'm all ears. 😊",
+        "It's okay to feel sad sometimes.",
+        "share with me what's making you feel this way."
+
+
+      ]
+    }
+   
+    
+  ]
+}
